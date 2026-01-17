@@ -545,14 +545,14 @@ store.subscribe(handleStateChange);
 
 // Mảng câu chúc màu hồng
 const WISH_MESSAGES = [
-	"Năm mới an khang thịnh vượng",
-	"Năm mới bình an",
-	"Chúc mọi điều ước của em đều trở thành hiện thực ✨",
-	"Chúc gia đình em luôn bình an và hạnh phúc ❤️",
-	"Chúc em luôn khỏe mạnh và tràn đầy năng lượng 💪",
-	"Chúc công việc thuận lợi, thăng tiến không ngừng 🚀",
-	"Chúc em luôn mỉm cười và yêu đời mỗi ngày 😊",
-	"Chúc em gặp nhiều may mắn và niềm vui 🎉",
+	"ngầu k minh",
+	"nghĩa tinh đẹp zai",
+	"nghĩa tinh đẳng cấp",
+	"nghĩa tinh top 1 tft",
+	"nghĩa tinh bench 100kg",
+	"nghĩa tinh bằng 100x thien minh",
+	"bruh bruh",
+	"vẫn nhớ Nhật Mai",
 ];
 
 // Sinh 1 câu chúc bay lên
